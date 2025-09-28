@@ -1,2 +1,12 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Force GitHub Linguist to classify all .php files as PHP
+*.php linguist-language=PHP
+
+# Force GitHub Linguist to classify all .css files as CSS
+*.css linguist-language=CSS
+
+# If GitHub wrongly detects Hack, override it
+*.hack linguist-language=PHP
+*.hh linguist-language=PHP
