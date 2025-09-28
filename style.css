@@ -1,0 +1,478 @@
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+.header {
+  width: 100%;
+  padding: 10px 80px;
+  background: #000000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+.name-bubble {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 22px;
+  font-weight: 900;
+  color: #fff;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.logo-icon {
+  width: 40px;
+  height: 40px;
+}
+.hero,
+#resume,
+.columns {
+  background: url("assets/bg.png") no-repeat center center;
+  background-size: cover;   /* stretches image to fit */
+  width: 100%;
+}
+/* ===== Layout Containers ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 70px;
+}
+.wrapper {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  min-height: 100vh;
+}
+.hero-text {
+  flex: 1 1 55%;
+  max-width: 700px;
+}
+.hero-text h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.hero-text h3 {
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 16px;
+  color: #ccc;
+}
+.hero-text p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #ddd;
+  margin-bottom: 22px;
+}
+.highlight {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ff0000;
+  margin: 16px 0;
+  border-left: 6px solid #ff0000;
+  padding-left: 12px;
+}
+
+/* ===== Hero Image & Circles ===== */
+.hero-image {
+  flex: 0 0 380px;
+  height: 380px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+}
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+}
+.circle-bg {
+  width: 410px;
+  height: 410px;
+  background: #ff0000;
+  border-radius: 50%;
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  z-index: 1;
+}
+.circle-small,
+.circle-smaller {
+  border-radius: 50%;
+  position: absolute;
+  background: #a40000dc;
+  z-index: 0;
+}
+.circle-small {
+  width: 100px;
+  height: 100px;
+  top: -60px;
+  right: 40px;
+}
+.circle-smaller {
+  width: 40px;
+  height: 40px;
+  top: -100px;
+  right: 140px;
+}
+
+/* ===== Buttons ===== */
+.btn,
+.download-btn,
+.project-btn {
+  display: inline-block;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.btn {
+  padding: 12px 30px;
+  margin-right: 12px;
+  background-color: #ff0000;
+  color: #fff;
+  border-radius: 25px;
+}
+.btn:hover {
+  background: #ffffff;
+  color: #ff0000;
+}
+.download-btn {
+  display: block;
+  margin: 20px 0 30px;
+  padding: 15px;
+  border: none;
+  color: #ff0000;
+  background: #fff;
+  font-size: 18px;
+}
+.download-btn:hover {
+  background: #ff0000;
+  color: #fff;
+}
+.project-btn {
+  width: 100%;
+  background: #444;
+  color: #fff;
+  padding: 12px 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border-radius: 4px;
+}
+.project-btn:hover {
+  background: #666;
+}
+
+/* ===== Section Header ===== */
+header {
+  background: red;
+  color: #fff;
+  text-align: center;
+  padding: 25px 20px;
+  margin-bottom: 25px;
+  border-radius: 5px;
+}
+header h1 {
+  font-size: 36px;
+  font-weight: bold;
+}
+header h3 {
+  font-size: 20px;
+  margin-top: 5px;
+  font-weight: normal;
+}
+.name-line {
+  display: inline-block;
+  position: relative;
+  padding-bottom: 6px;
+}
+.name-line::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: #fff;
+  margin: 0 auto;
+}
+
+/* ===== Columns ===== */
+.columns {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+.column-box {
+  flex: 1;
+  border: 2px solid red;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  line-height: 1.8;
+}
+.column-box h2 {
+  color: red;
+  border-bottom: 2px solid #fff;
+  padding-bottom: 6px;
+  margin: 20px 0 12px;
+  font-size: 25px;
+  font-weight: 600;
+}
+.column-box p,
+.column-box li {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+.column-box ul {
+  margin: 0 0 18px 20px;
+  padding: 0;
+}
+.column-box li {
+  margin-bottom: 8px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: red;
+  color: #fff;
+  margin-top: 10px;
+  padding: 20px;
+  text-align: center;
+}
+footer p {
+  margin: 2px 0;
+  line-height: 1.2;
+}
+
+/* ===== Resume Visibility ===== */
+#resume.hidden {
+  display: none;
+}
+/* ===== Shared Base Styles ===== */
+
+/* Pages (Landing, Registration, Login) */
+.landing-page,
+.registration-page,
+.login-page {
+  background: url("assets/bg.png") no-repeat center center;
+  background-size: cover;   /* stretch to fit the section */
+  background-attachment: scroll; /* or fixed if you want parallax */
+  color: #fff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main wrappers inside pages */
+.landing-container,
+.registration-main,
+.login-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Buttons (all pages) */
+.landing-btn,
+.registration-page .btn,
+.login-page .btn {
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 14px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+.landing-btn {
+  padding: 16px 35px;
+  min-width: 160px;
+  font-size: 18px;
+  border-radius: 10px;
+}
+.landing-btn:hover,
+.registration-page .btn:hover,
+.login-page .btn:hover {
+  background-color: #ffffff;
+  color: #ff0000
+}
+
+/* Footers (all pages) */
+.landing-footer,
+.registration-footer,
+.login-footer {
+  background-color: #e60000;
+  padding: 14px 30px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: auto;
+}
+.landing-footer .landing-icon,
+.registration-footer .landing-icon,
+.login-footer .landing-icon {
+  width: 35px;
+  height: 35px;
+  margin-right: 12px;
+  object-fit: contain;
+  display: inline-block;
+}
+
+/* ===== Landing Page Only ===== */
+.landing-page {
+  text-align: center;
+}
+.landing-container {
+  margin-bottom: 100px; /* push content higher */
+}
+.landing-logo {
+  max-width: 360px;
+  margin-bottom: 0; /* compressed with buttons */
+}
+.landing-btn-container {
+  display: flex;
+  gap: 60px;   /* large gap between buttons */
+  margin-top: 10px; /* tiny breathing room */
+}
+
+/* ===== Registration Page Only ===== */
+.registration-main {
+  padding-bottom: 60px;
+}
+.registration-page .form-box {
+  background: #00000000;
+  text-align: center;
+  width: 500px;
+}
+.registration-page .logo {
+  width: 60px;
+  margin-bottom: 0;
+}
+.registration-page h2 {
+  color: #e50914;
+  margin: 0 0 40px;
+  font-weight: bold;
+}
+.registration-page .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+.registration-page input {
+  padding: 14px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 14px;
+}
+.registration-page .full {
+  grid-column: span 2;
+}
+.registration-page .errors {
+  color: #ff4d4d;
+  margin-bottom: 15px;
+  text-align: left;
+}
+.registration-page .login-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+.registration-page .login-link a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+/* ===== Login Page Only ===== */
+.login-main {
+  padding-bottom: 40px;
+}
+.login-page .form-box {
+  background: #00000000;
+  text-align: center;
+  width: 400px;
+}
+.login-page .logo {
+  width: 60px;
+  margin-bottom: 0;
+}
+.login-page h2 {
+  color: #e50914;
+  margin: 0 0 40px;
+  font-weight: bold;
+}
+.login-page .form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.login-page input {
+  padding: 14px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 14px;
+}
+.login-page .errors {
+  color: #ff4d4d;
+  margin-bottom: 15px;
+  text-align: left;
+}
+.login-page .register-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+.login-page .register-link a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+.success {
+  color: #ff0000;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+}
+
